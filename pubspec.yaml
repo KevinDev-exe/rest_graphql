@@ -1,0 +1,23 @@
+name: rest_graphql
+description: "Proyecto híbrido REST y GraphQL de Películas"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.3.0            # De tu proyecto REST
+  graphql_flutter: ^5.1.2 # De tu proyecto GraphQL
+  get: ^4.7.2             # De tu proyecto GraphQL
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
